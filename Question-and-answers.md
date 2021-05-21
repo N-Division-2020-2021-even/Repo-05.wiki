@@ -1,36 +1,13 @@
-# Engineering Exploration
-## Course project data 
-### Student Information
+### 1.1 Questions and answers 
 
-### Question and answer:-
-
-* Maximum weight of the box which must be transferred 
-Answer:- 4-5 kgs 
-(Constraints)
-
-*  What should be the battery backup of the machine.
-Answer:- 3 hours max 
-(Objective)
-
-* The speed of the machine should be 
-Answer:- 10kmph
-(objective)
-
-* What should be the dimensions of the machine?
-Answer:- 2ft*2ft*2ft
-(constraints)
-
-* Till what time the machine should be fully charged?
-Answer:- within an hour
-(Objective)
-
-* If more weight is loaded than the limit then the machine should alert he operator by showing red light or by ringing siren.
-(Function)
-
-* Is the machine automatic or manual?
-Answer:- Semiautomatic and controlled by operator 
-(Constraint)
-
-* If the battery backup of the machine reaches to 10% then it should alert the operator by showing orange light.
-(Function)
-
+|SI.NO|Questions|Answers|objectives\constraints\functions|
+|-----|---------|-------|--------------------------------|
+|1    | Maximum weight of the box which must be transferred?| 4-5 kgs|Constraints|
+|2    | What should be the battery backup of the machine?| 3 hours max| Objective|
+|3    | The speed of the machine should be.| 10kmph| Objective|
+|4    | Dimensions of machine should be?| 2ft*2ft*2ft| Constraints|
+|5    | Till what time should the machine be fully charged?| Within 1 hour| Objective|
+|6    | Should the machine be automatic or manual?| Semiautomatic and controlled by operator| Objective|
+|7    | Should the machine be user friendly?| Yes| Objective|
+|8    | How many boxes should be transferred?| One box at a time| Objective|
+|9    | What other features are expected?| it should indicate the user if the box weight exceeds the limit of the machine and also indicate the operator after process completion| Function|
